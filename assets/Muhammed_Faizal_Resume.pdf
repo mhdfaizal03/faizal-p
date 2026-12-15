@@ -1,0 +1,123 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 3365 >> stream
+BT
+/F1 12 Tf
+/F2 18 Tf
+1 0 0 1 50 755 Tm
+(MUHAMMED FAIZAL M.) Tj
+/F1 11 Tf
+1 0 0 1 50 732.5 Tm
+(Software Developer | Flutter Developer) Tj
+/F1 9.5 Tf
+1 0 0 1 50 717.0 Tm
+(Calicut, Kerala, India | mhdfaizalofficial@gmail.com | github.com/mhdfaizal03) Tj
+/F1 9.5 Tf
+1 0 0 1 50 703.0 Tm
+(LinkedIn: linkedin.com/in/muhammed-faizal-93a6312a0/) Tj
+/F2 11 Tf
+1 0 0 1 50 683.0 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 50 667.5 Tm
+(Software Developer with a Bachelor of Commerce background who transitioned into software) Tj
+/F1 9.5 Tf
+1 0 0 1 50 653.5 Tm
+(development through self-learning and practical experience, specializing in Flutter and) Tj
+/F1 9.5 Tf
+1 0 0 1 50 639.5 Tm
+(cross-platform application development. Experienced in REST APIs, Firebase services,) Tj
+/F1 9.5 Tf
+1 0 0 1 50 625.5 Tm
+(application architectures, and backend technologies.) Tj
+/F2 11 Tf
+1 0 0 1 50 605.5 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 50 590.0 Tm
+(Softroniics Technologies - Software Developer \(Flutter\) [Sept 2024 - Present]) Tj
+/F1 9.5 Tf
+1 0 0 1 50 575.5 Tm
+(- Developing and maintaining Flutter applications with responsive, reusable UI components.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 561.5 Tm
+(- Integrating REST APIs, backend services, Firebase auth, and database services.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 547.5 Tm
+(- Managing state using BLoC, Provider, and GetX with structured architecture.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 533.5 Tm
+(- Debugging issues, collaborating with teams, and supporting testing & release prep.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 519.5 Tm
+(- Coordinating technical learning activities and mentoring students in programming.) Tj
+/F2 11 Tf
+1 0 0 1 50 499.5 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 50 484.0 Tm
+(Languages: Dart, Java, C, JavaScript) Tj
+/F1 9.5 Tf
+1 0 0 1 50 470.0 Tm
+(Mobile: Flutter, Android Development, Cross-Platform, Responsive UI) Tj
+/F1 9.5 Tf
+1 0 0 1 50 456.0 Tm
+(State Management: BLoC, Provider, GetX) Tj
+/F1 9.5 Tf
+1 0 0 1 50 442.0 Tm
+(Backend & DB: Firebase, Cloud Firestore, Realtime DB, Node.js, Express.js, MongoDB, MySQL, REST APIs) Tj
+/F1 9.5 Tf
+1 0 0 1 50 428.0 Tm
+(Local Storage: SQLite, Hive, SharedPreferences) Tj
+/F1 9.5 Tf
+1 0 0 1 50 414.0 Tm
+(Architecture: Clean Architecture, MVVM, MVC, OOP, API Integration, JSON Parsing, Modular Dev) Tj
+/F1 9.5 Tf
+1 0 0 1 50 400.0 Tm
+(Tools: Git, GitHub, Postman, Android Studio, VS Code, Figma, Xcode) Tj
+/F2 11 Tf
+1 0 0 1 50 380.0 Tm
+(SELECTED PROJECTS & CONCEPTS) Tj
+/F1 9.5 Tf
+1 0 0 1 50 364.5 Tm
+(01. Hey Style \(Flutter, Node.js, MongoDB, REST APIs\) - Salon & service management ecosystem.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 350.5 Tm
+(02. Behold Aspire \(Flutter, Node.js, Express.js, MongoDB\) - Student career & psychology platform.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 336.5 Tm
+(03. FindYourSpec \(Flutter, REST APIs, DB Integration\) - Smartphone intelligence platform.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 322.5 Tm
+(04. Deen Companion \(Flutter, REST APIs, Auth, Backend\) - Role-based digital community platform.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 308.5 Tm
+(05. QuickServe \(Flutter, Firebase, Firestore\) - QR-based restaurant ordering concept.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 294.5 Tm
+(06. TrailMates \(Flutter, Firebase, BLoC\) - Community-focused travel concept.) Tj
+/F2 11 Tf
+1 0 0 1 50 274.5 Tm
+(EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 50 259.0 Tm
+(Bachelor of Commerce \(B.Com\) | Self-taught Software Developer) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003668 00000 n 
+0000003738 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3813
+%%EOF
